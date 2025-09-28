@@ -1,6 +1,6 @@
 # 🌐 Personal Portfolio Website  
 
-A modern, responsive, and interactive **Portfolio Website** built as part of **Outrix Task - 3**.  
+A modern, responsive, and interactive **Portfolio Website** .
 This project focuses on creating a **user-friendly interface** with smooth navigation, attractive design, and interactive components to showcase projects, skills, and achievements.  
 
 ---
