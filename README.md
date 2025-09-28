@@ -29,11 +29,6 @@ This project focuses on creating a **user-friendly interface** with smooth navig
 - **CSS3** (Flexbox, Grid, Animations)  
 - **JavaScript (ES6)**  
 
----
-
-## 📸 Preview  
-
-![Portfolio Preview](https://via.placeholder.com/1000x500?text=Portfolio+Website+Preview)  
 
 ---
 
@@ -41,7 +36,7 @@ This project focuses on creating a **user-friendly interface** with smooth navig
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/portfolio-website.git
+   git clone https://github.com/nishi719/PortFolio_.git
 
 2. Navigate to the project folder:
    ```bash
